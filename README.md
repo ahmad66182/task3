@@ -8,7 +8,6 @@ A comprehensive security code review of a Python application identifying 8 vulne
 - `vulnerable_app.py` — Sample code with 8 intentional security vulnerabilities
 - `secure_app.py` — Fully remediated secure version of the same code
 - `Task3_Secure_Coding_Review_CodeAlpha.docx` — Full professional report
-
 ### Vulnerabilities Found
 | ID   | Vulnerability           | Severity | CWE     | OWASP        |
 |------|------------------------|----------|---------|--------------|
